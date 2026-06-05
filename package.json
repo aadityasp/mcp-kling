@@ -1,0 +1,69 @@
+{
+  "name": "mcp-kling",
+  "version": "6.0.0",
+  "description": "The complete Model Context Protocol server for Kling AI — text/image-to-video, Kling 3.0 native 4K, multi-shot, motion control, multi-element & reference video, video extension, lip-sync, avatars, text/video-to-audio, TTS & voice cloning, image generation/omni/expansion, AI multi-shot, virtual try-on and account tools. Built for the latest Kling models (v3, v3-omni, video-o1, v2.6, v2.5-turbo, v2.1).",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-kling": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "node --env-file=.env --import tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx scripts/smoke.ts",
+    "test:e2e": "npm run build && node scripts/e2e-stdio.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "kling",
+    "kling-ai",
+    "kling-3",
+    "kling-v3",
+    "kling-2.5",
+    "ai-video",
+    "text-to-video",
+    "image-to-video",
+    "video-generation",
+    "lip-sync",
+    "avatar",
+    "tts",
+    "voice-clone",
+    "image-generation",
+    "virtual-try-on",
+    "claude",
+    "anthropic",
+    "cursor"
+  ],
+  "license": "MIT",
+  "author": "aadityasp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aadityasp/mcp-kling.git"
+  },
+  "homepage": "https://github.com/aadityasp/mcp-kling#readme",
+  "bugs": {
+    "url": "https://github.com/aadityasp/mcp-kling/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.3",
+    "jose": "^5.9.6",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+.env
+.env.local
+.DS_Store
+kling-output/
+
+# Personal example scripts — not part of the published server
+scripts/animate-anniversary.mjs
+scripts/recover-tasks.mjs
